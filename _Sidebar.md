@@ -1,4 +1,5 @@
 * [Home](https://github.com/gabrielfvale/scrappy/wiki)
 * [Getting Started](https://github.com/gabrielfvale/scrappy/wiki/Getting-Started)
 * [Configuration](https://github.com/gabrielfvale/scrappy/wiki/Configuration)
+* [Platform assignment and file types](https://github.com/gabrielfvale/scrappy/wiki/Platform-assignment-and-file-types)
 * [FAQ](https://github.com/gabrielfvale/scrappy/wiki/FAQ)
