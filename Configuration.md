@@ -109,6 +109,8 @@ Example:
 My Nintendo Folder = snes
 ```
 
+If you need help with platform assignments, check the [Platform assignments and file types](https://github.com/gabrielfvale/scrappy/wiki/Platform-assignment-and-file-types) section.
+
 ---
 
 ### **[platformsSelected] Section**
