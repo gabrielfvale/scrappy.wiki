@@ -5,15 +5,15 @@ Scrappy is an art scraper for muOS, with the standout feature of incorporating a
 ## Features
 * Skyscraper backend (artwork XML, cached data, and many other features)
 * Auto-detection of storage preferences
-* Configurable app options (see config.ini)
-* Simple UI (a bit cluttered at the moment)
-* Support for user-created artworks (drop your XML in templates/)
-* Based on LOVE2D, runs "natively"
+* Auto-detection of ROM folders (based on muOS core assignments)
+* Configurable app options
+* Simple UI & navigation
+* Support for user-created artworks (easily drop your XML in `templates/`)
+* Support for `arm64` devices with LOVE2d
+* OTA updates
 
 ## Caveats
-* Screenscraper credentials need to be manually added to skyscraper_config.ini
-* Scraping specific platforms requires modifying config.ini
-* Slightly slow on the first scrape (this is expected, but worth noting)
-* Artwork XMLs must output a cover, as this is what the program uses to display a preview and copy the artworks.
+* Screenscraper credentials need to be manually added to `skyscraper_config.ini`
+* First time scraping can be slow (this is expected, but worth noting)
 
-![image](https://github.com/user-attachments/assets/63d5b497-a420-4037-9382-e26eb89197ee)
+![image](https://github.com/user-attachments/assets/3f22110f-9df0-4ee6-80f5-e83f42dd1052)
