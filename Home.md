@@ -9,6 +9,7 @@ Scrappy is an art scraper for muOS, with the standout feature of incorporating a
 * Configurable app options
 * Simple UI & navigation
 * Support for user-created artworks (easily drop your XML in `templates/`)
+* Support for `box`, `preview` and `splash` outputs
 * Support for `arm64` devices with LOVE2d
 * OTA updates
 
