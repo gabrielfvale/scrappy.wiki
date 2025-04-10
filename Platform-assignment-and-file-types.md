@@ -166,6 +166,7 @@ Nintendo DS
 SNK Neo Geo
 SNK Neo Geo CD
 Nintendo NES-Famicom
+Nintendo FDS
 SNK Neo Geo Pocket - Color
 SNK Neo Geo Pocket - Color
 Palm OS
